@@ -28,15 +28,15 @@
   <section id="about" class="section">
     <div class="section__inner about">
       <div class="about__media">
-        <img src="images/about.jpg" alt="Members of Twin Cities Effective Giving" />
+        <app-carousel [images]="carouselPhotos" />
       </div>
       <div class="about__copy">
         <p class="section__eyebrow">About us</p>
-        <h2 class="section__title">A giving circle with a bias toward evidence</h2>
+        <h2 class="section__title">A community with a bias toward evidence</h2>
         <p>
           Twin Cities Effective Giving is a local group for anyone who wants their donations to do
           as much good as possible. Together we explore the research, debate tough questions, and
-          pool our giving toward the causes where it helps most.
+          encourage each other to give more effectively.
         </p>
         <p>
           Want to learn more about the broader movement our local group is a part of?
@@ -45,7 +45,7 @@
         </p>
         <ul class="about__bullets">
           <li>Monthly meetups in the Twin Cities metro</li>
-          <li>No experience with philanthropy research required</li>
+          <li>No experience needed</li>
           <li>Open to every giving level — your voice counts</li>
         </ul>
       </div>
@@ -106,6 +106,21 @@
           ></iframe>
         </div>
       </div>
+
+      <div class="past-events">
+        <h3 class="past-events__title">Past events</h3>
+        <p class="past-events__intro">
+          A look back at our 2026 highlights — thanks everybody for another great year of TCEG!
+        </p>
+        <ol class="past-events__list">
+          @for (event of pastEvents; track $index) {
+            <li class="past-event">
+              <span class="past-event__num">{{ $index + 1 }}</span>
+              <span class="past-event__name">{{ event }}</span>
+            </li>
+          }
+        </ol>
+      </div>
     </div>
   </section>
 
@@ -115,8 +130,8 @@
         <p class="section__eyebrow">Get involved</p>
         <h2 class="section__title">Stay in the loop</h2>
         <p>
-          Sign up for occasional emails about upcoming meetups, grant decisions, and research worth
-          reading. No spam — just the good stuff.
+          Sign up for occasional emails about upcoming meetups, events, and research worth reading.
+          No spam — just the good stuff.
         </p>
         <div class="join__socials">
           @for (social of site.socials; track social.url) {

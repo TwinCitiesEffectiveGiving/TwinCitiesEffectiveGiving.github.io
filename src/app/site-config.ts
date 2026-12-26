@@ -3,7 +3,7 @@ export const siteConfig = {
   shortName: 'TCEG',
   tagline: 'Doing good, effectively',
   description:
-    'A giving circle for people in the Twin Cities who want their donations to make the biggest possible difference. We learn, discuss, and encourage each other on our giving journeys to maximize our positive impact.',
+    'A community for people in the Twin Cities who want their donations to make the biggest possible difference. We learn, discuss, and encourage each other on our giving journeys to maximize our positive impact.',
   email: 'begleyre@gmail.com',
   address: 'Twin Cities Metro, MN',
   calendarId: '890fe32dd1ab8fe27c6b1acc17153695630951e5f19bcb29614172da8e3b5d03@group.calendar.google.com',

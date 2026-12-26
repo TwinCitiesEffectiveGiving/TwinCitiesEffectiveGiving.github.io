@@ -160,10 +160,6 @@ main {
   align-items: center;
 }
 
-.about__media img {
-  border-radius: 1.5rem;
-}
-
 .about__bullets {
   margin: 1.5rem 0 0;
   padding: 0;
@@ -312,6 +308,62 @@ main {
   background: var(--paper);
 }
 
+/* ---------- Past events ---------- */
+
+.past-events {
+  margin-top: 3.5rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.past-events__title {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+}
+
+.past-events__intro {
+  margin: 0;
+  color: var(--ink-soft);
+  max-width: 60ch;
+}
+
+.past-events__list {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem 1.25rem;
+}
+
+.past-event {
+  display: flex;
+  gap: 0.9rem;
+  align-items: center;
+  background: var(--paper-soft);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 0.75rem 1rem;
+}
+
+.past-event__num {
+  display: grid;
+  place-items: center;
+  flex: 0 0 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.past-event__name {
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
 /* ---------- Join / Signup ---------- */
 
 .join {
@@ -420,6 +472,10 @@ main {
   }
 
   .events {
+    grid-template-columns: 1fr;
+  }
+
+  .past-events__list {
     grid-template-columns: 1fr;
   }
 }

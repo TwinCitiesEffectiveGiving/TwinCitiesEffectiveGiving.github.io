@@ -3,12 +3,13 @@ import { FormsModule } from '@angular/forms';
 import { DomSanitizer, type SafeResourceUrl } from '@angular/platform-browser';
 import { Navbar } from './navbar/navbar';
 import { Footer } from './footer/footer';
+import { Carousel, type CarouselImage } from './carousel/carousel';
 import { EventsService } from './events.service';
 import { siteConfig } from './site-config';
 
 @Component({
   selector: 'app-root',
-  imports: [Navbar, Footer, FormsModule],
+  imports: [Navbar, Footer, Carousel, FormsModule],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })
@@ -36,15 +37,41 @@ export class App implements OnInit {
         'We draw on effective altruism research and charity evaluators like GiveWell to find interventions with strong evidence of impact.',
     },
     {
-      title: 'Pooled giving',
+      title: 'Individual giving',
       description:
-        'Members contribute to a shared fund, so even small donations add up to grants that make a real difference.',
+        'Everyone gives on their own terms, using the research and ideas we share to direct their donations where they can do the most good.',
     },
     {
       title: 'Local community',
       description:
-        'Monthly meetups for conversation, guest speakers, and deciding together where our next grant goes.',
+        'Monthly meetups for conversation, guest speakers, and learning together about effective giving.',
     },
+  ];
+
+  protected readonly pastEvents = [
+    'Jan. “Food, Friends, and Articles”',
+    'Feed My Starving Children',
+    'Presentation Night',
+    'Twin Cities Effective Giving / One for the World Trivia & Happy Hour',
+    'May “Food, Friends, and Articles”',
+    'Documentary Night',
+    'Jul. “Food, Friends, and Articles”',
+    'Twin Cities Effective Giving / Compassionate Action for Animals Dine-Out',
+    'Tabling - CedarFest',
+    'Church USAID Cuts Presentation',
+    'Tabling - VegFest',
+    'UMN Presentation',
+    'Book Club - Moral Ambition',
+    'Giving Season Event',
+  ];
+
+  protected readonly carouselPhotos: readonly CarouselImage[] = [
+    { src: 'images/about.jpg', alt: 'Members of Twin Cities Effective Giving' },
+    { src: 'images/recap-1.png', alt: 'Photo from a 2026 TCEG event' },
+    { src: 'images/recap-2.png', alt: 'Photo from a 2026 TCEG event' },
+    { src: 'images/recap-3.png', alt: 'Photo from a 2026 TCEG event' },
+    { src: 'images/recap-4.png', alt: 'Photo from a 2026 TCEG event' },
+    { src: 'images/recap-5.png', alt: 'Photo from a 2026 TCEG event' },
   ];
 
   protected onSubscribe(): void {
